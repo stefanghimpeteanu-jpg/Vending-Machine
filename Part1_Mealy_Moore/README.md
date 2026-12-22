@@ -1,1 +1,1 @@
-Varianta 1: Automat de cafea Mealy si Moore
+Version 1: Mealy and Moore coffee vending machine
