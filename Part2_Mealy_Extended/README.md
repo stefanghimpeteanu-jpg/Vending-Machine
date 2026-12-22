@@ -1,1 +1,1 @@
-Varianta 2: Automat de cafea Mealy extins
+Version 2: Extended Mealy coffee vending machine
