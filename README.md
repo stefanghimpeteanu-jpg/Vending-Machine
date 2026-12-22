@@ -1,14 +1,15 @@
-# Automat de Cafea Mealy și Moore (SystemVerilog / FPGA)
+# Mealy and Moore Coffee Vending Machine (SystemVerilog / FPGA)
 
-Proiect digital proiectat și verificat în SystemVerilog care implementează logica de control a unui automat de cafea (gestionarea monedelor introduse, eliberarea produsului și a restului) folosind două arhitecturi clasice de automate cu stări finite: Mealy și Moore.
+Digital project designed and verified in SystemVerilog that implements the control logic of a coffee vending machine (handling inserted coins, dispensing the product, and returning change) using two classic finite state machine architectures: Mealy and Moore.
 
-## Ierarhia Modulelor
+## Module Hierarchy
 
-- automatcafea_mealy.sv — Implementarea automatului cu stări finite de tip Mealy, în care ieșirile depind atât de starea curentă, cât și de intrările curente.
-- automatcafea_moore.sv — Implementarea automatului cu stări finite de tip Moore, în care ieșirile depind exclusiv de starea curentă.
-- testbench.sv — Modul de simulare care testează simultan cele două automate pe aceleași secvențe de introducere a monedelor.
+- automatcafea_mealy.sv — Implementation of the Mealy finite state machine, where outputs depend on both the current state and the current inputs.
+- automatcafea_moore.sv — Implementation of the Moore finite state machine, where outputs depend exclusively on the current state.
+- testbench.sv — Simulation module that simultaneously tests both state machines on the same coin insertion sequences.
 
-## Tehnologii Utilizate
+## Technologies Used
 
-- Limbaj HDL: SystemVerilog (Design RTL și Verificare)
-- Mediu de dezvoltare și simulare: Xilinx Vivado (XSim)
+- HDL Language: SystemVerilog (RTL Design and Verification)
+- Development and Simulation Environment: Xilinx Vivado (XSim)
+
